@@ -1,0 +1,35 @@
+CUDA Image Processing for MNIST Dataset
+
+=== GPU Information ===
+Number of CUDA devices: 1
+
+Device 0: NVIDIA RTX A5000
+  Compute capability: 8.6
+  Total global memory: 24246 MB
+  Multiprocessors: 64
+  Max threads per block: 1024
+=======================
+
+Loading images from: data/mnist_train.csv
+Loaded 50 images from data/mnist_train.csv
+
+=== Processing Configuration ===
+Filter type: sharpen
+Number of images: 50
+Output directory: output
+================================
+
+Progress: 10/50 images
+Progress: 20/50 images
+Progress: 30/50 images
+Progress: 40/50 images
+Progress: 50/50 images
+
+=== Processing Summary ===
+Successfully processed: 50 images
+Total time: 191.82 ms
+Average time per image: 3.692 ms
+Throughput: 260.66 images/sec
+==========================
+
+Processing complete. Output saved to: output/

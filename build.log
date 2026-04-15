@@ -1,0 +1,4 @@
+nvcc -arch=sm_75 -O3 -std=c++11 -c src/image_processor.cu -o build/image_processor.o
+nvcc -arch=sm_75 -O3 -std=c++11 -c src/main.cpp -o build/main.o
+nvcc -arch=sm_75 -O3 -std=c++11 build/image_processor.o build/main.o -o mnist_processor
+Build complete: mnist_processor
